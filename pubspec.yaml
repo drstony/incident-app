@@ -1,0 +1,67 @@
+name: incident_app
+description: Baustellen Incident Manager App
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.0
+  riverpod_annotation: ^2.1.0
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # HTTP Client
+  dio: ^5.3.0
+  retrofit: ^4.1.0
+  json_annotation: ^4.8.0
+
+  # Local Database
+  sqflite: ^2.3.0
+  path: ^1.8.0
+
+  # Photos
+  image_picker: ^1.0.0
+  image: ^4.1.0
+
+  # GPS/Location
+  geolocator: ^9.0.0
+
+  # Material Design
+  flutter_localizations:
+    sdk: flutter
+
+  # Other
+  intl: ^0.19.0
+  uuid: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.0
+  json_serializable: ^6.7.0
+  retrofit_generator: ^7.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/icons/
+    - assets/images/
+
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
